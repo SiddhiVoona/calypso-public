@@ -1,0 +1,14 @@
+{
+  "updated": "2026-01-05",
+  "rule": "Newest wins. Robin's own words beat a tool result, and a tool result beats an unchecked claim.",
+  "facts": [
+    {"area": "Garden", "name": "Plots taken", "value": "7 of 12", "as_of": "2026-01-05"},
+    {"area": "Garden", "name": "Sign-up form", "value": "Drafted, not tested", "as_of": "2026-01-05"},
+    {"area": "Podcast", "name": "Pilot", "value": "Outline done, nothing recorded", "as_of": "2026-01-04"}
+  ],
+  "open": [
+    {"area": "Garden", "sev": "now", "title": "Test the sign-up form", "detail": "Ask two volunteers.", "added": "2026-01-05", "due": "2026-01-09"},
+    {"area": "Podcast", "sev": "soon", "title": "Record the test episode", "detail": "Ten minutes is enough.", "added": "2026-01-04", "due": null},
+    {"area": "Garden", "sev": "later", "title": "Redesign the website", "detail": "Parked until sign-ups close.", "added": "2025-12-28", "due": null}
+  ]
+}
